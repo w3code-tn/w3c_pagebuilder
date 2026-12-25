@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ---
 
-## [Unreleased]
+## [14.0.0] - 2026-12-25
 
 ### Added
 - **Palette of content elements** at the right of the page module, for TYPO3 13.4 and 14.3. It shows the elements of the "Create new content" wizard that the user may create on the page.

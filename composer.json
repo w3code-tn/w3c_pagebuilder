@@ -64,7 +64,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "w3c_pagebuilder",
-            "version": "0.1.0",
+            "version": "14.0.0",
             "Package": {
                 "providesPackages": {}
             },
