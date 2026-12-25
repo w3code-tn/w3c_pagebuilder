@@ -1,0 +1,12 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  W3code\W3cPagebuilder\:
+    resource: '../Classes/*'
+
+  # Public for the tests
+  W3code\W3cPagebuilder\Service\PaletteRenderer:
+    public: true

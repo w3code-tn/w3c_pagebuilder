@@ -1,0 +1,12 @@
+# lib.contentElement comes from EXT:fluid_styled_content or from the theme
+tt_content.w3c_container_50_50 =< lib.contentElement
+tt_content.w3c_container_50_50 {
+    templateName = W3cContainer
+    templateRootPaths.1766620800 = EXT:w3c_pagebuilder/Resources/Private/Templates/ContentElements/
+    settings.columns = 2
+    dataProcessing.1766620800 = B13\Container\DataProcessing\ContainerProcessor
+}
+tt_content.w3c_container_33_66 < tt_content.w3c_container_50_50
+tt_content.w3c_container_66_33 < tt_content.w3c_container_50_50
+tt_content.w3c_container_33_33_33 < tt_content.w3c_container_50_50
+tt_content.w3c_container_33_33_33.settings.columns = 3

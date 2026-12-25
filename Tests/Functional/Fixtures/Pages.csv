@@ -1,0 +1,7 @@
+"pages"
+,"uid","pid","title","slug","TSconfig","perms_everybody","sys_language_uid","l10n_parent","is_siteroot"
+,1,0,"Root","/","",17,0,0,1
+,2,1,"Button hidden","/a","mod.web_layout.pagebuilder.hideNewContentButton = 1",17,0,0,0
+,3,1,"Disabled","/b","mod.web_layout.pagebuilder.disabled = 1",17,0,0,0
+,4,1,"Only for admins","/c","",0,0,0,0
+,5,0,"Racine","/","",17,1,1,1

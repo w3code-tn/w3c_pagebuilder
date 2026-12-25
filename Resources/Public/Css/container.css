@@ -1,0 +1,27 @@
+.w3c-container {
+  display: grid;
+  gap: var(--w3c-container-gap, 1.5rem);
+}
+
+/* Long words and wide tables must not change the width of the columns */
+.w3c-container-column {
+  min-width: 0;
+}
+
+@media (min-width: 48rem) {
+  .w3c_container_50_50 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .w3c_container_33_33_33 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .w3c_container_33_66 {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .w3c_container_66_33 {
+    grid-template-columns: 2fr 1fr;
+  }
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:w3c_pagebuilder/Resources/Private/Language/locallang.xlf" date="2026-12-25T00:00:00Z" product-name="w3c_pagebuilder">
+        <header/>
+        <body>
+            <trans-unit id="palette.title">
+                <source>Content elements</source>
+            </trans-unit>
+            <trans-unit id="palette.usage">
+                <source>Drag an element into the page, or click it and then choose its position.</source>
+            </trans-unit>
+            <trans-unit id="palette.expand">
+                <source>Show the names</source>
+            </trans-unit>
+            <trans-unit id="palette.collapse">
+                <source>Show only the icons</source>
+            </trans-unit>
+            <trans-unit id="palette.error">
+                <source>The content elements could not be loaded. Reload the page to try again.</source>
+            </trans-unit>
+            <trans-unit id="position.insert">
+                <source>Insert here: %s</source>
+            </trans-unit>
+            <trans-unit id="position.column">
+                <source>Column "%s"</source>
+            </trans-unit>
+            <trans-unit id="position.choose">
+                <source>%s: choose a position in the page, or press Escape to cancel.</source>
+            </trans-unit>
+            <trans-unit id="position.none">
+                <source>This element is not allowed in any column of this page.</source>
+            </trans-unit>
+            <trans-unit id="position.error">
+                <source>The element could not be inserted. Reload the page and try again.</source>
+            </trans-unit>
+            <trans-unit id="preview.otherPage">
+                <source>The preview shows another page. Select it in the page tree to add content.</source>
+            </trans-unit>
+            <trans-unit id="container.group">
+                <source>Columns</source>
+            </trans-unit>
+            <trans-unit id="container.50_50">
+                <source>2 columns: 50 / 50</source>
+            </trans-unit>
+            <trans-unit id="container.50_50.description">
+                <source>Two columns of the same width</source>
+            </trans-unit>
+            <trans-unit id="container.33_33_33">
+                <source>3 columns: 33 / 33 / 33</source>
+            </trans-unit>
+            <trans-unit id="container.33_33_33.description">
+                <source>Three columns of the same width</source>
+            </trans-unit>
+            <trans-unit id="container.33_66">
+                <source>2 columns: 33 / 66</source>
+            </trans-unit>
+            <trans-unit id="container.33_66.description">
+                <source>A narrow column on the left, a wide one on the right</source>
+            </trans-unit>
+            <trans-unit id="container.66_33">
+                <source>2 columns: 66 / 33</source>
+            </trans-unit>
+            <trans-unit id="container.66_33.description">
+                <source>A wide column on the left, a narrow one on the right</source>
+            </trans-unit>
+            <trans-unit id="container.column.left">
+                <source>Left</source>
+            </trans-unit>
+            <trans-unit id="container.column.center">
+                <source>Center</source>
+            </trans-unit>
+            <trans-unit id="container.column.right">
+                <source>Right</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

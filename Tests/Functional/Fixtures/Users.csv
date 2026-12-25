@@ -1,0 +1,9 @@
+"be_groups"
+,"uid","pid","title","db_mountpoints","tables_select","tables_modify"
+,1,0,"Editors","1","pages,tt_content","tt_content"
+,2,0,"Readers","1","pages,tt_content",""
+"be_users"
+,"uid","pid","username","admin","usergroup","options"
+,1,0,"admin",1,"",0
+,2,0,"editor",0,"1",3
+,3,0,"reader",0,"2",3

@@ -1,0 +1,74 @@
+{
+    "name": "w3code/w3c-pagebuilder",
+    "type": "typo3-cms-extension",
+    "description": "Palette of content elements in the page module: drag them into the page.",
+    "homepage": "https://www.w3code.tn/",
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "backend",
+        "page module",
+        "content elements",
+        "drag and drop"
+    ],
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Mehdi Guermazi",
+            "email": "mehdi.guermazi@w3code.tn",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">= 8.2 < 8.5",
+        "typo3/cms-backend": "^13.4 || ^14.3",
+        "typo3/cms-core": "^13.4 || ^14.3"
+    },
+    "require-dev": {
+        "b13/container": "^4.1",
+        "friendsofphp/php-cs-fixer": "^3.86.0",
+        "typo3/cms-fluid-styled-content": "^13.4 || ^14.3",
+        "typo3/testing-framework": "^9.2"
+    },
+    "suggest": {
+        "b13/container": "Adds containers with 2 or 3 columns to the palette",
+        "typo3/cms-viewpage": "Adds the palette to the \"Preview\" module too"
+    },
+    "replace": {
+        "typo3-ter/w3c_pagebuilder": "self.version"
+    },
+    "autoload": {
+        "psr-4": {
+            "W3code\\W3cPagebuilder\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "W3code\\W3cPagebuilder\\Tests\\": "Tests/"
+        }
+    },
+    "config": {
+        "vendor-dir": ".Build/vendor",
+        "bin-dir": ".Build/bin",
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "php:cs": "php-cs-fixer fix --config=Build/php-cs-fixer.php -v --dry-run --using-cache no --diff",
+        "php:fix": "php-cs-fixer fix --config=Build/php-cs-fixer.php",
+        "test": "phpunit -c Build/phpunit/FunctionalTests.xml"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "w3c_pagebuilder",
+            "version": "0.1.0",
+            "Package": {
+                "providesPackages": {}
+            },
+            "web-dir": ".Build/Web"
+        }
+    }
+}

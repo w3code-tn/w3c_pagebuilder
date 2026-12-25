@@ -1,0 +1,6 @@
+"tt_content"
+,"uid","pid","sorting","colPos","CType","header","sys_language_uid","tx_container_parent"
+,10,1,10,0,"w3c_container_50_50","",0,0
+,12,1,11,201,"header","Child left",0,10
+,11,1,12,0,"w3c_container_33_33_33","",0,0
+,13,1,13,203,"header","Child right",0,11

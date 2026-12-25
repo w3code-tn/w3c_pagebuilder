@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fr" datatype="plaintext" original="EXT:w3c_pagebuilder/Resources/Private/Language/locallang.xlf" date="2026-12-25T00:00:00Z" product-name="w3c_pagebuilder">
+        <header/>
+        <body>
+            <trans-unit id="palette.title" approved="yes">
+                <source>Content elements</source>
+                <target>Éléments de contenu</target>
+            </trans-unit>
+            <trans-unit id="palette.usage" approved="yes">
+                <source>Drag an element into the page, or click it and then choose its position.</source>
+                <target>Glissez un élément dans la page, ou cliquez dessus puis choisissez son emplacement.</target>
+            </trans-unit>
+            <trans-unit id="palette.expand" approved="yes">
+                <source>Show the names</source>
+                <target>Afficher les noms</target>
+            </trans-unit>
+            <trans-unit id="palette.collapse" approved="yes">
+                <source>Show only the icons</source>
+                <target>Afficher seulement les icônes</target>
+            </trans-unit>
+            <trans-unit id="palette.error" approved="yes">
+                <source>The content elements could not be loaded. Reload the page to try again.</source>
+                <target>Les éléments de contenu n'ont pas pu être chargés. Rechargez la page pour réessayer.</target>
+            </trans-unit>
+            <trans-unit id="position.insert" approved="yes">
+                <source>Insert here: %s</source>
+                <target>Insérer ici : %s</target>
+            </trans-unit>
+            <trans-unit id="position.column" approved="yes">
+                <source>Column "%s"</source>
+                <target>Colonne « %s »</target>
+            </trans-unit>
+            <trans-unit id="position.choose" approved="yes">
+                <source>%s: choose a position in the page, or press Escape to cancel.</source>
+                <target>%s : choisissez un emplacement dans la page, ou appuyez sur Échap pour annuler.</target>
+            </trans-unit>
+            <trans-unit id="position.none" approved="yes">
+                <source>This element is not allowed in any column of this page.</source>
+                <target>Cet élément n'est autorisé dans aucune colonne de cette page.</target>
+            </trans-unit>
+            <trans-unit id="position.error" approved="yes">
+                <source>The element could not be inserted. Reload the page and try again.</source>
+                <target>L'élément n'a pas pu être inséré. Rechargez la page et réessayez.</target>
+            </trans-unit>
+            <trans-unit id="preview.otherPage" approved="yes">
+                <source>The preview shows another page. Select it in the page tree to add content.</source>
+                <target>L'aperçu montre une autre page. Sélectionnez-la dans l'arborescence pour y ajouter du contenu.</target>
+            </trans-unit>
+            <trans-unit id="container.group" approved="yes">
+                <source>Columns</source>
+                <target>Colonnes</target>
+            </trans-unit>
+            <trans-unit id="container.50_50" approved="yes">
+                <source>2 columns: 50 / 50</source>
+                <target>2 colonnes : 50 / 50</target>
+            </trans-unit>
+            <trans-unit id="container.50_50.description" approved="yes">
+                <source>Two columns of the same width</source>
+                <target>Deux colonnes de même largeur</target>
+            </trans-unit>
+            <trans-unit id="container.33_33_33" approved="yes">
+                <source>3 columns: 33 / 33 / 33</source>
+                <target>3 colonnes : 33 / 33 / 33</target>
+            </trans-unit>
+            <trans-unit id="container.33_33_33.description" approved="yes">
+                <source>Three columns of the same width</source>
+                <target>Trois colonnes de même largeur</target>
+            </trans-unit>
+            <trans-unit id="container.33_66" approved="yes">
+                <source>2 columns: 33 / 66</source>
+                <target>2 colonnes : 33 / 66</target>
+            </trans-unit>
+            <trans-unit id="container.33_66.description" approved="yes">
+                <source>A narrow column on the left, a wide one on the right</source>
+                <target>Une colonne étroite à gauche, une large à droite</target>
+            </trans-unit>
+            <trans-unit id="container.66_33" approved="yes">
+                <source>2 columns: 66 / 33</source>
+                <target>2 colonnes : 66 / 33</target>
+            </trans-unit>
+            <trans-unit id="container.66_33.description" approved="yes">
+                <source>A wide column on the left, a narrow one on the right</source>
+                <target>Une colonne large à gauche, une étroite à droite</target>
+            </trans-unit>
+            <trans-unit id="container.column.left" approved="yes">
+                <source>Left</source>
+                <target>Gauche</target>
+            </trans-unit>
+            <trans-unit id="container.column.center" approved="yes">
+                <source>Center</source>
+                <target>Centre</target>
+            </trans-unit>
+            <trans-unit id="container.column.right" approved="yes">
+                <source>Right</source>
+                <target>Droite</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
