@@ -1,7 +1,7 @@
 {
     "name": "w3code/w3c-pagebuilder",
     "type": "typo3-cms-extension",
-    "description": "Palette of content elements in the page module: drag them into the page.",
+    "description": "Page Builder - Palette of content elements for the page and preview modules: drag them into the page.",
     "homepage": "https://www.w3code.tn/",
     "keywords": [
         "TYPO3",
@@ -64,7 +64,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "w3c_pagebuilder",
-            "version": "14.0.0",
+            "version": "14.0.1",
             "Package": {
                 "providesPackages": {}
             },

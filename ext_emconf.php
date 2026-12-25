@@ -2,13 +2,13 @@
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Page Builder',
-    'description' => 'Palette of content elements in the page module: drag them into the page.',
+    'description' => 'Palette of content elements for the page and preview modules: drag them into the page.',
     'category' => 'be',
     'author' => 'Mehdi Guermazi',
     'author_email' => 'mehdi.guermazi@w3code.tn',
     'author_company' => 'W3code',
     'state' => 'stable',
-    'version' => '14.0.0',
+    'version' => '14.0.1',
     'constraints' => [
         'depends' => [
             'typo3' => '13.4.0-14.3.99',

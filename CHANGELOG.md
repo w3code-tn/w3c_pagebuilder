@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [14.0.1] - 2026-12-25
+
+### Fixed
+- **Title** The extension is now called "Page Builder" in the extension list of TYPO3 and in the TYPO3 Extension Repository, instead of its description.
+
 ## [14.0.0] - 2026-12-25
 
 ### Added
